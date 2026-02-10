@@ -1,0 +1,18 @@
+.load{
+    
+    width: 50px;
+    height: 50px;
+    border-top: 1px solid pink;
+    border-color: red;
+    border-radius: 50%;
+    animation: spin 2s linear infinite;
+}
+ @keyframes spin {
+    to{
+        transform: rotate(360deg);
+    }
+    from{
+        transform: rotate(0deg);
+    }
+    
+ }

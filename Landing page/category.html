@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pogo | Categories</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* RESET & BASIC */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f8fafc;
+      color: #1e1e2f;
+    }
+
+    /* HEADER */
+    header {
+      background: #1e1e2f;
+      color: #fff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav ul li {
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li:hover {
+      color: #00d8ff;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle div {
+      width: 25px;
+      height: 3px;
+      background: #fff;
+      margin: 4px 0;
+    }
+
+    /* PAGE TITLE */
+    .page-header {
+      text-align: center;
+      margin: 50px 0 20px;
+    }
+
+    .page-header h2 {
+      font-size: 2.2rem;
+      color: #1e1e2f;
+    }
+
+    .page-header p {
+      color: #555;
+      margin-top: 8px;
+    }
+
+    /* CATEGORY GRID */
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      padding: 40px 10%;
+    }
+
+    .category-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .category-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+    }
+
+    .category-card img {
+      width: 60px;
+      margin-bottom: 15px;
+    }
+
+    .category-card h3 {
+      color: #1e1e2f;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .category-card p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #1e1e2f;
+      color: #ccc;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 0.9rem;
+    }
+
+    /* RESPONSIVE NAV */
+    @media (max-width: 768px) {
+      nav ul {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: #1e1e2f;
+        flex-direction: column;
+        width: 200px;
+        padding: 20px;
+        display: none;
+      }
+      nav ul.active {
+        display: flex;
+      }
+      .menu-toggle {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Pogo</h1>
+    <nav>
+      <ul>
+        <li onclick="window.location.href='index.html'">Home</li>
+        <li onclick="window.location.href='category.html'">Category</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </header>
+
+ 
+  <section class="page-header">
+    <h2>Our Services & Categories</h2>
+    <p>Explore what Pogo IT Solutions offers to empower your business digitally.</p>
+  </section>
+
+  
+  <section class="categories">
+    <div class="category-card">
+      <img src="https://img.icons8.com/color/96/code.png" alt="Web Dev" />
+      <h3>Web Development</h3>
+      <p>Design and build modern, high-performing websites tailored for your brand.</p>
+    </div>
+
+    <div class="category-card">
+      <img src="https://img.icons8.com/color/96/android-os.png" alt="App Dev" />
+      <h3>App Development</h3>
+      <p>Powerful mobile applications for Android and iOS platforms.</p>
+    </div>
+
+    <div class="category-card">
+      <img src="https://img.icons8.com/color/96/cloud.png" alt="Cloud" />
+      <h3>Cloud Solutions</h3>
+      <p>Scalable and secure cloud infrastructure to grow your business globally.</p>
+    </div>
+
+    <div class="category-card">
+      <img src="https://img.icons8.com/color/96/artificial-intelligence.png" alt="AI" />
+      <h3>AI & Automation</h3>
+      <p>Intelligent automation and AI-driven insights for next-gen productivity.</p>
+    </div>
+
+    <div class="category-card">
+      <img src="https://img.icons8.com/color/96/database.png" alt="Data" />
+      <h3>Data Analytics</h3>
+      <p>Transform data into strategic insights with advanced analytics solutions.</p>
+    </div>
+
+    <div class="category-card">
+      <img src="https://img.icons8.com/color/96/technical-support.png" alt="Support" />
+      <h3>IT Support</h3>
+      <p>24/7 technical support to keep your systems up and running smoothly.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Pogo IT Solutions | All rights reserved</p>
+  </footer>
+
+  <!-- JS for Mobile Menu -->
+  <script>
+    const toggle = document.getElementById("menu-toggle");
+    const navList = document.querySelector("nav ul");
+
+    toggle.addEventListener("click", () => {
+      navList.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

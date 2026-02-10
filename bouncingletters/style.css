@@ -1,0 +1,26 @@
+
+    body{
+        justify-content: center;
+        align-items: center;
+        background-color: black;
+        height: 100vh;
+        display: flex;
+        font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    }
+
+    h1{
+        color: aliceblue;
+        letter-spacing: 5px;
+        font-size: 3rem;
+    }
+
+    h1 span{
+        display: inline-block;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
+
+    h1 span:hover{
+           transform: translateY(-15px);
+           color: blueviolet;
+    }

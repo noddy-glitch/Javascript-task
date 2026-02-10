@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+.stars {
+  display: flex;
+  gap: 3px;
+  cursor: pointer;
+}
+
+.stars span {
+  font-size: 50px;
+  color: #ccc; /* inactive star */
+  transition: color 0.3s;
+}
+
+.stars span.hover,
+.stars span.selected {
+  color: purple; /* yellow star */
+}
+
+#rating-value {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #333;
+
+}
